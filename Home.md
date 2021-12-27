@@ -1,4 +1,3 @@
-
 	ASUS Zenbook 14 Laptop
 	ASUS
 	14 Inches
@@ -10,8 +9,8 @@
 	6
 	NVIDIA
 
- ![center](file:///C:/Users/user/Desktop/save.jpeg)
- ![center](file:///C:/Users/user/Desktop/save.jpeg)
+ ![Save](file:///C:/Users/user/Desktop/save.jpeg)
+ ![Save](file:///C:/Users/user/Desktop/save.jpeg)
  ![Load](C:/Users/user/Desktop/load.jpeg)
  ![Load](file:///C:/Users/user/Desktop/load1.jpeg)
  ![ShortestPath](file:///C:/Users/user/Desktop/short.jpeg)
