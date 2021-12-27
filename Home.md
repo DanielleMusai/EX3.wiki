@@ -15,8 +15,13 @@
 ---
  ![Load](C:/Users/user/Desktop/load.jpeg)
  ![Load](file:///C:/Users/user/Desktop/load1.jpeg)
+---
  ![ShortestPath](file:///C:/Users/user/Desktop/short.jpeg)
  ![ShortestPath](file:///C:/Users/user/Desktop/short1.jpeg)
+---
  ![Center](file:///C:/Users/user/Desktop/center1.jpeg)
  ![Center](file:///C:/Users/user/Desktop/center.jpeg)
- ![TSP](file:///C:/Users/user/Desktop/tsp1.jpeg)![TSP](file:///C:/Users/user/Desktop/tsp.jpeg)
+---
+ ![TSP](file:///C:/Users/user/Desktop/tsp1.jpeg)
+ ![TSP](file:///C:/Users/user/Desktop/tsp.jpeg)
+---
