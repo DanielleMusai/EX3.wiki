@@ -10,7 +10,6 @@
 	NVIDIA
 
  ![Save](file:///C:/Users/user/Desktop/save.jpeg)
----
  ![Save](file:///C:/Users/user/Desktop/save.jpeg)
 ---
  ![Load](C:/Users/user/Desktop/load.jpeg)
