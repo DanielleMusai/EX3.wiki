@@ -10,7 +10,7 @@
 	6
 	NVIDIA
 
- [save ](file:///C:/Users/user/Desktop/save.jpeg)
+  (file:///C:/Users/user/Desktop/save.jpeg)
   file:///C:/Users/user/Desktop/save.jpeg
  [Load](C:/Users/user/Desktop/load.jpeg)
  [Load](file:///C:/Users/user/Desktop/load1.jpeg)
